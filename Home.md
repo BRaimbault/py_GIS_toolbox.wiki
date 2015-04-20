@@ -1,4 +1,3 @@
-#py_GIS_toolbox
 ##List of scripts in Python for GIS software
 
 ###jOSM 
