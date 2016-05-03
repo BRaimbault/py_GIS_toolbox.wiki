@@ -14,4 +14,4 @@
 
 ###Geocoder
 
-* To be added
+* Developed mainly by Jie https://github.com/jiev333 from my suggestion
