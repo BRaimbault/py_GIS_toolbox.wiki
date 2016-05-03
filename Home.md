@@ -14,6 +14,4 @@
 
 ###Geocoder
 
-* [PCode_Script.py](https://github.com/BRaimbault/py_GIS_toolbox/blob/master/PCoding/PCode_Script.py) -> Takes a list of places (Adm N, Adm N+1) and matches them with their associated [P-Codes](https://sites.google.com/site/ochaimwiki/geodata-preparation-manual/p-code-guidelines) from a given list. Matching is based on names proximity-score when no exact match exists
-
-Developed mainly by [Jie Volckart](https://github.com/jiev333) after my suggestions
+* [PCode_Script.py](https://github.com/BRaimbault/py_GIS_toolbox/blob/master/PCoding/PCode_Script.py) -> Takes a list of places (Adm N, Adm N+1) and matches them with their associated [P-Codes](https://sites.google.com/site/ochaimwiki/geodata-preparation-manual/p-code-guidelines) from a given list. Matching is based on names proximity-score when no exact match exists (developed mainly by [Jie Volckart](https://github.com/jiev333) after my suggestions)
